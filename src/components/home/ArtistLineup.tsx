@@ -68,8 +68,8 @@ function NameRow({
 }
 
 export function ArtistLineup() {
-  const [active, setActive] = useState(lineupRows[0][0])
-  const [pinned, setPinned] = useState('')
+  const [active, setActive] = useState<string>(lineupRows[0][0])
+  const [pinned, setPinned] = useState<string>('')
 
   function pick(name: string) {
     setActive(name)

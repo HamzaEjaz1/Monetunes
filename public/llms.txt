@@ -1,0 +1,49 @@
+# Monetunes
+
+> Monetunes is music-rights infrastructure that finds and collects unpaid publishing royalties for artists, labels, and publishers across 200+ collection societies. Artists keep 100% ownership. There is no subscription and no upfront fee.
+
+Monetunes is not a distributor replacement. Distributors keep paying master (recording) royalties. Monetunes collects publishing royalties — performance, mechanical, and other income societies hold that distributors typically do not pay.
+
+## Key facts
+
+- Product: royalty discovery and collection for songs the rightsholder already owns
+- Coverage: 200+ collection societies worldwide
+- Upfront cost: €0. No subscription and no setup fee
+- Publishing commission: 15% of royalties Monetunes collects
+- Publishing bundled with distribution: 13.5%
+- Distribution commission: 10%
+- Sync commission: 25% of the upfront sync fee
+- Ownership: the artist, label, or publisher keeps 100% of the copyright
+- Existing income: untouched. Current distributor or PRO payments continue
+- Payouts: monthly, once the balance reaches €50, in the currency the user chooses
+- Minimum term: 1 year, then cancel anytime, with data portability
+- If Monetunes collects nothing, the user pays nothing
+- Signup: artist name or Spotify link, free estimate
+- Labels, publishers, and managers: book a demo
+- Support: support@monetunes.com
+
+## How it works
+
+1. Sign up. Create an account in under a minute.
+2. Add your songs. Import tracks or add works manually.
+3. Track earnings. Royalty statements arrive as societies pay them.
+
+## Answers artists ask
+
+- What does it cost? Nothing upfront. Monetunes charges a flat 15% commission on the royalties it collects (25% on sync placements). No monthly or annual subscription and no setup fee. If nothing is collected, you pay nothing.
+- Do I keep ownership of my songs? Yes. Monetunes does not take ownership. You keep ownership and control of your music.
+- My distributor already pays me. What is this for? A distributor normally collects master royalties, the recording side of streams. Monetunes collects publishing royalties: performance, mechanical, and certain unclaimed income songs earn as compositions. The distributor keeps paying as usual.
+- I’m already with a PRO. Does that change? The PRO usually keeps paying the songwriter share directly. Monetunes works alongside it and collects the publisher share and other unclaimed publishing royalties. You do not need a PRO first. Registration is part of onboarding.
+- What if my royalties are small? Every royalty is collected, no matter the amount. Payouts go out monthly once the balance reaches €50. Amounts below €50 roll over.
+- How long until I get paid? Collection is not instant. After songs are registered, the first meaningful statements can take around 6 months, or several society payment cycles. Timing depends on the society, the territory, and the type of royalty.
+
+## Pages
+
+- [Home](https://www.monetunes.com/): product, pricing, how it works, and the questions above
+
+## Contact
+
+- Email: support@monetunes.com
+- LinkedIn: https://www.linkedin.com/company/monetunes/
+- X: https://x.com/getmonetunes
+- Instagram: https://www.instagram.com/getmonetunes

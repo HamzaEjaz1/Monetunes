@@ -1,28 +1,81 @@
+import { useState } from 'react'
 import { lineupRows, riaaTracks } from '../../data/content'
 import { Marquee } from '../Marquee'
+
+function NameButton({
+  name,
+  active,
+  pinned,
+  onHover,
+  onPick,
+}: {
+  name: string
+  active: boolean
+  pinned: boolean
+  onHover: (name: string) => void
+  onPick: (name: string) => void
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pinned}
+      onMouseEnter={() => onHover(name)}
+      onFocus={() => onHover(name)}
+      onClick={() => onPick(name)}
+      className="group mx-5 shrink-0 border-0 bg-transparent p-0 text-[length:var(--mt-name)] leading-none font-semibold tracking-tight whitespace-nowrap text-paper"
+    >
+      <span className="relative inline-block pb-1">
+        {name}
+        <span
+          className={`absolute right-0 bottom-0 left-0 h-0.5 origin-left bg-mt-red transition-transform duration-200 ${
+            active ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+          }`}
+        />
+      </span>
+    </button>
+  )
+}
 
 function NameRow({
   names,
   reverse,
+  active,
+  pinned,
+  onHover,
+  onPick,
 }: {
   names: readonly string[]
   reverse?: boolean
+  active: string
+  pinned: string
+  onHover: (name: string) => void
+  onPick: (name: string) => void
 }) {
   return (
     <Marquee direction={reverse ? 'right' : 'left'}>
       {names.map((name) => (
-        <span
+        <NameButton
           key={name}
-          className="mx-5 shrink-0 text-[length:var(--mt-name,clamp(34px,3.35vw,48px))] font-semibold tracking-tight whitespace-nowrap"
-        >
-          {name}
-        </span>
+          name={name}
+          active={active === name}
+          pinned={pinned === name}
+          onHover={onHover}
+          onPick={onPick}
+        />
       ))}
     </Marquee>
   )
 }
 
 export function ArtistLineup() {
+  const [active, setActive] = useState(lineupRows[0][0])
+  const [pinned, setPinned] = useState('')
+
+  function pick(name: string) {
+    setActive(name)
+    setPinned((current) => (current === name ? '' : name))
+  }
+
   return (
     <section className="mt-lineup" aria-label="100K+ songs from the biggest names in music.">
       <div className="mt-wrap mt-lineup__head">
@@ -37,10 +90,40 @@ export function ArtistLineup() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-5">
-        <NameRow names={lineupRows[0]} />
-        <NameRow names={lineupRows[1]} reverse />
-        <NameRow names={lineupRows[2]} />
+      <div className={`flex flex-col gap-5 ${pinned ? 'mt-lineup-held' : ''}`}>
+        <p className="mt-certs__title mx-auto w-full max-w-[1440px] px-[var(--mt-gutter)]">
+          {pinned
+            ? 'Click the underlined name again to let the row move.'
+            : 'Rest on a name to pause its row. Click to hold it.'}
+        </p>
+        <NameRow
+          names={lineupRows[0]}
+          active={active}
+          pinned={pinned}
+          onHover={(name) => {
+            if (!pinned) setActive(name)
+          }}
+          onPick={pick}
+        />
+        <NameRow
+          names={lineupRows[1]}
+          reverse
+          active={active}
+          pinned={pinned}
+          onHover={(name) => {
+            if (!pinned) setActive(name)
+          }}
+          onPick={pick}
+        />
+        <NameRow
+          names={lineupRows[2]}
+          active={active}
+          pinned={pinned}
+          onHover={(name) => {
+            if (!pinned) setActive(name)
+          }}
+          onPick={pick}
+        />
       </div>
 
       <div className="mt-wrap">

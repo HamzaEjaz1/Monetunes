@@ -56,6 +56,12 @@
   background: #0a0a0a;
 }
 
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mt-story {
+    --mt-story-header: 7rem;
+  }
+}
+
 .mt-story-stage {
   position: sticky;
   top: var(--mt-story-header);
@@ -264,6 +270,11 @@
 
 .animate-marquee-right {
   animation: marquee-right 45s linear infinite;
+}
+
+.mt-lineup-held .animate-marquee-left,
+.mt-lineup-held .animate-marquee-right {
+  animation-play-state: paused;
 }
 
 @keyframes marquee-long {
